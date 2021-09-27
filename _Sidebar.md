@@ -4,6 +4,7 @@
 <p>
 
 - [Day1](https://github.com/ai-esg/our-history/wiki/Week8-Day1)
+- [Day2](https://github.com/ai-esg/our-history/wiki/Week8-Day2)
 
 </p>
 </details>
