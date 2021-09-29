@@ -1,3 +1,7 @@
+### Ground Rule
+- [git convention]()
+
+
 ### 회의록
 <details>
 <summary> 1주차 </summary>
