@@ -1,7 +1,8 @@
 ### Ground Rule
 - [Git Convention](https://github.com/ai-esg/our-history/wiki/Git-Convention)
 
-
+### 기술 문서
+- [Wandb 연동](https://dot-tuck-e6d.notion.site/use-wandb-967640103b5a44cca8f5247bf9f62123)
 ### 회의록
 <details>
 <summary> 1주차 </summary>
