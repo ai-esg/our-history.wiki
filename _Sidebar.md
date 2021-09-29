@@ -1,5 +1,5 @@
 ### Ground Rule
-- [git convention]()
+- [Git Convention](https://github.com/ai-esg/our-history/wiki/Git-Convention)
 
 
 ### 회의록
