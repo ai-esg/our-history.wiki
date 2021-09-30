@@ -21,6 +21,8 @@
 - [Day1](https://github.com/ai-esg/our-history/wiki/Week9-Day1)
 - [Day2](https://github.com/ai-esg/our-history/wiki/Week9-Day2)
 - [Day3](https://github.com/ai-esg/our-history/wiki/Week9-Day3)
+- [Day4](https://github.com/ai-esg/our-history/wiki/Week9-Day4)
+
 </p>
 </details>
 
