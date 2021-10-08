@@ -3,6 +3,12 @@
 - [Wandb Convention](https://github.com/ai-esg/our-history/wiki/Wandb-Convention)
 ### 기술 문서
 - [Wandb 연동](https://dot-tuck-e6d.notion.site/use-wandb-967640103b5a44cca8f5247bf9f62123)
+
+### 팀 회고록
+
+- [Week10](https://github.com/ai-esg/our-history/wiki/%ED%8C%80-%ED%9A%8C%EA%B3%A0)
+
+
 ### 회의록
 <details>
 <summary> 1주차 </summary>
