@@ -43,8 +43,12 @@
 
 </p>
 </details>
+
 <summary> 4주차 </summary>
 <p>
-- [Day1](https://github.com/ai-esg/our-history/wiki/Week11-Day1)
+
+- [Day1](https://github.com/ai-esg/our-history/wiki/Week10-Day1)
+
+
 </p>
 </details>
