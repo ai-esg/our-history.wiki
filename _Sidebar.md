@@ -42,6 +42,9 @@
 - [Day4](https://github.com/ai-esg/our-history/wiki/Week10-Day4)
 
 </p>
+</details>
+
+<details>
 <summary> 4주차 </summary>
 <p>
 
