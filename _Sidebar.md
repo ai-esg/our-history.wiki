@@ -2,7 +2,7 @@
 - [Git Convention](https://github.com/ai-esg/our-history/wiki/Git-Convention)
 - [Wandb Convention](https://github.com/ai-esg/our-history/wiki/Wandb-Convention)
 ### 기술 문서
-- [Wandb 연동](https://dot-tuck-e6d.notion.site/use-wandb-967640103b5a44cca8f5247bf9f62123)
+- [Wandb 연동](https://mycogno.notion.site/use-wandb-967640103b5a44cca8f5247bf9f62123)
 
 ### 팀 회고록
 
