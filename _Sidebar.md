@@ -1,6 +1,6 @@
 ### Ground Rule
 - [Git Convention](https://github.com/ai-esg/our-history/wiki/Git-Convention)
-- [GIT hook](https://github.com/ai-esg/our-history/wiki/black-Git-hook-%EC%84%A4%EC%A0%95)
+- [Git Hook](https://github.com/ai-esg/our-history/wiki/black-Git-hook-%EC%84%A4%EC%A0%95)
 - [Wandb Convention](https://github.com/ai-esg/our-history/wiki/Wandb-Convention)
 
 ### 기술 문서
