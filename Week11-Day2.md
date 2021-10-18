@@ -74,4 +74,4 @@
     - 토 : 홍현승
     - 일 : 박아멘
 
-- [이미지 변경시 참고](https://github.com/ai-esg/our-history/wiki/%EB%B6%80%EC%A0%9C:-%EC%9D%B4%EB%AF%B8%EC%A7%80-%ED%94%84%EB%A1%9C%ED%95%84-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
+- [이미지 변경시 참고](https://github.com/ai-esg/our-history/wiki/%ED%94%84%EB%A1%9C%ED%95%84%EC%9A%A9-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EB%8B%A4%EC%9A%B4%EB%B0%A9%EB%B2%95)
