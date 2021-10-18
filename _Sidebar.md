@@ -57,3 +57,12 @@
 
 </p>
 </details>
+
+<details>
+<summary> 5주차 </summary>
+<p>
+
+- [Day1](https://github.com/ai-esg/our-history/wiki/Week12-Day1)
+
+</p>
+</details>
