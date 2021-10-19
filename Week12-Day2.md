@@ -46,6 +46,7 @@
     - 박아멘
     - 박마루찬
 
+## docs title 은 과연 어떻게 활용 수 있을까??
 
 #### Read
 
@@ -63,7 +64,6 @@
     2. embedding 저장
     3. elasticsearch 도입 후 기존과 비교
     4. 혼합해서 사용(elasticsearch, sparse, dense..)
-
 
 #### data 분석 (+ 각 페이즈별 input - output)
 - 시간이 남거나, 다음 도전이 어렵다면 짬을 내서 시도해 보자. 빠를수록 좋다.
