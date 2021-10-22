@@ -1,7 +1,7 @@
 # 팀 NLP 11조 Week12 Day5
 
 ## 목차
-- [팀 NLP 11조 Week12 Day4](#팀-nlp-11조-week12-day5)
+- [팀 NLP 11조 Week12 Day5](#팀-nlp-11조-week12-day5)
 	- [목차](#목차)
 	- [일자](#일자)
 	- [팀원](#팀원)
