@@ -1,8 +1,7 @@
-https://magnetikonline.github.io/markdown-toc-generate/
-# 팀 NLP 11조 Week12 Day4
+# 팀 NLP 11조 Week12 Day5
 
 ## 목차
-- [팀 NLP 11조 Week12 Day4](#팀-nlp-11조-week12-day4)
+- [팀 NLP 11조 Week12 Day4](#팀-nlp-11조-week12-day5)
 	- [목차](#목차)
 	- [일자](#일자)
 	- [팀원](#팀원)
@@ -21,7 +20,7 @@ https://magnetikonline.github.io/markdown-toc-generate/
 
 
 ## 일자
-- 2021.10.21 목
+- 2021.10.22 금
 
 ## 팀원
 - 문석암_T2075
