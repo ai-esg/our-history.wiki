@@ -74,3 +74,11 @@
 - [Day5](https://github.com/ai-esg/our-history/wiki/Week12-Day5)
 </p>
 </details>
+
+<details>
+<summary> 6주차 </summary>
+<p>
+
+- [Day1](https://github.com/ai-esg/our-history/wiki/Week13-Day1)
+</p>
+</details>
