@@ -87,6 +87,7 @@
 </p>
 </details>
 
+</details>
 <summary> 7주차 </summary>
 <p>
 
