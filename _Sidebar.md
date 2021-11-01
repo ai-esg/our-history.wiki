@@ -90,6 +90,8 @@
 <details>
 <summary> 7주차 </summary>
 <p>
+
 - [Day1](https://github.com/ai-esg/our-history/wiki/Week13-Day1)
+
 </p>
 </details>
