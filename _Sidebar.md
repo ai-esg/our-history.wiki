@@ -15,6 +15,8 @@
 
 - [Week10](https://github.com/ai-esg/our-history/wiki/%ED%8C%80-%ED%9A%8C%EA%B3%A0)
 - [Week14](https://github.com/ai-esg/our-history/wiki/Week14-%ED%8C%80%ED%9A%8C%EA%B3%A0)
+- [Week16](https://github.com/ai-esg/our-history/wiki/Week16-%ED%8C%80%ED%9A%8C%EA%B3%A0)
+
 
 ### 회의록
 <details>
