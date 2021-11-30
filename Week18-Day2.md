@@ -3,12 +3,13 @@
 ## 목차
 - [피어세션](#피어세션)
 - [최종 프로젝트](#최종-프로젝트)
+	- [Auto ML](#auto-ml)
+	- [분업](#분업)
 	- [실험할 사항](#실험할-사항)
 	- [전처리](#전처리)
 		- [google](#google)
 		- [blog](#blog)
 	- [google api 크롤링](#google-api-크롤링)
-
 
 ## 일자
 - 2021.11.30 화
@@ -34,9 +35,34 @@
 ## 최종 프로젝트
 [최종 프로젝트](/s_kXXdg_SmqCq8UDxRSr4A)에서 작성
 
+### Auto ML
+
+-> 나눠서 돌리
+-> DB-> 사람이 전부 접속
+
+
+### 분업
+
+코드 -> MRC 
+branch model
+
+- 전처리 (서울만)
+    - raw (글 없는 것만 제외) 
+- 모델 (서울만)
+    - In-batch
+        - Context 개별 (무지성 결합, 모든 조합), 통합
+    - Non In-batch
+        - Context 개별 (무지성 결합), 통합
+- 실험 -> 전처리 수정하고 반복
+- 테마별 성능 비교
+
+
+1. Context 에 대한 검증
+    - 조건 일정 점수 이상일 경우(acc/f1 ?? 이상인 경우) top 10개에 포함된 경우
+
 
 ### 실험할 사항
-
+- '광명동굴' 이건 진짜 잘 찾아야 맞는거 데이터가 정말 많음
 
 - Non in-batch / query, context top 10 pair
 - In-batch / query(1), context(1)
@@ -50,11 +76,13 @@
             - google
             - blog
             - 하게된다면 그냥 각 context별로 score을 내는 방식? 곱보다는 합? 합이라고 하기에는 중복이 문제인데. train
-            
+
     2. 하나의 명소를 합친 context
         - 모델을 돌려서 top 1이 답
             - blog 전부 합쳐진 상태
-        
+
+
+
 ### 전처리
 
 
