@@ -11,12 +11,6 @@
 			- [구글 리뷰](#구글-리뷰)
 			- [blog](#blog)
 		- [시도할 내용](#시도할-내용)
-	- [Sub heading 01](#sub-heading-01)
-	- [Sub heading 02](#sub-heading-02)
-- [Heading 02](#heading-02)
-	- [Sub heading 03](#sub-heading-03)
-- [single inline code line](#single-inline-code-line)
-- [`multiple` inline `code lines`](#multiple-inline-code-lines)
 
 # 팀 NLP 11조 Week19 Day1
 
