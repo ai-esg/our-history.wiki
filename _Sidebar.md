@@ -159,7 +159,7 @@
 <summary> 12주차 </summary>
 <p>
 
-- [Day1]
+- [Day1](https://github.com/ai-esg/our-history/wiki/Week19-Day1)
 
 </p>
 </details>
