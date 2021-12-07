@@ -160,6 +160,7 @@
 <p>
 
 - [Day1](https://github.com/ai-esg/our-history/wiki/Week19-Day1)
+- [Day2](https://github.com/ai-esg/our-history/wiki/Week19-Day2)
 
 </p>
 </details>
