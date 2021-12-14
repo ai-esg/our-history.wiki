@@ -173,6 +173,7 @@
 <p>
 
 - [Day1](https://github.com/ai-esg/our-history/wiki/Week20-Day1)
+- [Day2](https://github.com/ai-esg/our-history/wiki/Week20-Day2)
 
 
 </p>
