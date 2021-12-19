@@ -6,6 +6,7 @@
 
 ### 기술 문서
 - [Wandb 연동](https://mycogno.notion.site/use-wandb-967640103b5a44cca8f5247bf9f62123)
+- [BE 환경설정](https://mycogno.notion.site/BE-5b57a6ac24264fa6b5f43f5bd6e0eed0)
 
 ### Chore
 - [프로필 이미지](https://github.com/ai-esg/our-history/wiki/%ED%94%84%EB%A1%9C%ED%95%84%EC%9A%A9-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EB%8B%A4%EC%9A%B4%EB%B0%A9%EB%B2%95)
