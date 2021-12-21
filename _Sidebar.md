@@ -181,3 +181,14 @@
 
 </p>
 </details>
+
+<details>
+<summary> 14주차 </summary>
+<p>
+
+- [Day1](https://github.com/ai-esg/our-history/wiki/Week21-Day1)
+
+
+</p>
+</details>
+
