@@ -187,7 +187,7 @@
 <p>
 
 - [Day1](https://github.com/ai-esg/our-history/wiki/Week21-Day1)
-
+- [Day2](https://github.com/ai-esg/our-history/wiki/Week21-Day2)
 
 </p>
 </details>
